@@ -19,6 +19,7 @@ Flow: `scenarios` / `assets` → `develop` → PR → `master`. Push freely to e
 ## Layout
 
 - `assets/characters/`, `assets/locations/`, `assets/props/`, `assets/references/` — source images fed to Higgsfield as references.
+- `previz/` — box blockouts rendered in Blender, with the scripts that build them.
 - `scenarios/NN-short-name.md` — one file per scenario, created from `scenarios/_template.md`.
 
 Asset file names: lowercase Latin letters, digits and hyphens.

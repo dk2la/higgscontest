@@ -2,7 +2,7 @@
 
 - **Status:** draft
 - **Higgsfield model / mode:** not chosen yet
-- **Format:** 16:9, 55–60 seconds, trailer
+- **Format:** 16:9, 58 seconds, trailer: 10 generated scenes and a title card
 - **Tagline:** "Your feedback is very important to us."
 
 ## Idea
@@ -42,12 +42,12 @@ The four operator sheets give the background its variety: `operator-4-sheet.png`
 
 | Segment | Music and effects |
 |---------|-------------------|
-| 0–11 s  | Near silence: fluorescent hum, the operator's voice, a low pulse |
-| 11–20 s | Office murmur fades in, the pulse grows, cuts off on the key press |
-| 20–31 s | Hard contrast: a fast, bright beat under the life montage |
-| 31–48 s | The beat is muffled, the heavy low pulse returns, keyboards tick |
-| 48–56 s | Only the phone vibrating, then total silence |
-| 56–60 s | A single hit on the title card |
+| 0–17 s  | Near silence: fluorescent hum, the operator's voice, a low pulse. Office murmur fades in during the reveal; everything cuts off on the key press |
+| 17–21 s | Silence, then one low hit on the phone on the asphalt |
+| 21–30 s | Hard contrast: a fast, bright beat under Mia's life |
+| 30–43 s | The beat is muffled as the door closes; the heavy low pulse returns, keyboards tick |
+| 43–54 s | Only the phone vibrating, then total silence |
+| 54–58 s | A single hit on the title card |
 
 ## Characters
 
@@ -59,17 +59,14 @@ The four operator sheets give the background its variety: `operator-4-sheet.png`
 
 ## Assets
 
-Ready:
+All references are ready; no separate location or prop images are needed. Each scene is generated from these:
 
 - `assets/characters/mia-sheet.png`
 - `assets/characters/boss-sheet.png`
+- `assets/characters/operator-4-sheet.png` — hero operator
+- `assets/characters/operator-1-sheet.png`, `operator-2-sheet.png`, `operator-3-sheet.png` — background operators
+- `assets/characters/caller-sheet.png`
 - `assets/locations/office-top-down.png`
-
-To make:
-
-- `assets/characters/` — operator sheet, caller sheet
-- `assets/locations/` — office at eye level and from the floor, evening street, Mia's life locations (city street, cafe, rooftop, seashore)
-- `assets/props/` — headset, desk phone with a "CALL" key, Mia's mobile phone
 
 ## Shared style block
 
@@ -84,153 +81,113 @@ subtle stop-motion feel
 
 ## Generation constraints
 
-The model generates clips of at least 4 seconds. Every shot is therefore generated at 4 seconds or longer and trimmed to its edit length in the editor. Timecodes in the shot list are edit lengths, not generation lengths.
+- The model generates clips of at least 4 seconds, so no scene is shorter than that and nothing depends on trimming a clip down to a couple of seconds.
+- At most 10 generated scenes. The title card is made in the editor.
+- The headlight flash at the start of scene 4 is a white fade added in the editor.
 
-- For shots that run 2–3 seconds in the edit, the action must read in any 2-second window of the clip: one simple continuous motion, no setup and no ending.
-- Pick the best window when trimming; the first and last frames of a generated clip are usually the weakest.
-- A6 is two separate generations: the headlights and the phone on the asphalt.
-- The title card is made in the editor, not generated.
+## Sequence
 
-| Shots | Clips | Edit length each | Generate each | Generated total |
-|-------|-------|------------------|---------------|-----------------|
-| A1, A3, A4 | 3 | 4 s | 4 s | 12 s |
-| A2, A5 | 2 | 3 s | 4 s | 8 s |
-| A6 (two clips) | 2 | 1 s | 4 s | 8 s |
-| B1–B4 | 4 | 2 s | 4 s | 16 s |
-| B5 | 1 | 3 s | 4 s | 4 s |
-| C1, C3 | 2 | 3 s | 4 s | 8 s |
-| C2 | 1 | 4 s | 4 s | 4 s |
-| D1 | 1 | 3 s | 4 s | 4 s |
-| D2, D3 | 2 | 2 s | 4 s | 8 s |
-| E1–E4 | 4 | 2 s | 4 s | 16 s |
-| **Total** | **22** | **56 s** | | **88 s** |
+| # | Scene | Length | Runs |
+|---|-------|--------|------|
+| 1 | The operator, from the floor | 6 s | 0–6 s |
+| 2 | The caller on the street | 4 s | 6–10 s |
+| 3 | The office is revealed, the call ends | 7 s | 10–17 s |
+| 4 | The phone on the asphalt | 4 s | 17–21 s |
+| 5 | Mia's life: the bicycle | 4 s | 21–25 s |
+| 6 | Mia's life: the rooftop | 5 s | 25–30 s |
+| 7 | First day: the door and the boss | 7 s | 30–37 s |
+| 8 | The CALL key | 6 s | 37–43 s |
+| 9 | Unknown | 5 s | 43–48 s |
+| 10 | Her own voice | 6 s | 48–54 s |
+| — | Title card | 4 s | 54–58 s |
 
-## Shots
+## Scenes
 
-### Part A. Cold open (0–20 s)
+### 1. The operator, from the floor (6 s)
 
-#### A1 — Operator from the floor (0–4 s)
-
-- **Prompt:** `Extreme low angle from floor level, wide-angle lens. A tired paper operator in a headset with a microphone sits at a grey paper desk with a monitor and a desk phone, lit by a single cold pool of light from a fluorescent tube above. Everything around him is in total darkness.`
-- **Camera:** slowly rises from the floor.
+- **What happens:** We start on the floor of a dark room. One operator at his desk in a single pool of light, talking into his headset. The camera slowly rises from the floor to the level of his face. Nothing else is visible.
+- **Camera:** extreme low angle, wide-angle lens, slow continuous rise.
 - **Line (operator):** "…and one last question. If you could live it all again — would you change anything?"
-- **References:** `assets/locations/office-top-down.png`
+- **References:** `operator-4-sheet.png`, `office-top-down.png`
+- **Prompt:** `Extreme low angle from floor level, wide-angle lens. A tired paper call-center operator in a headset with a microphone sits at a grey paper desk with a monitor and a desk phone, lit by a single cold pool of light from a fluorescent tube above; everything around him is in total darkness. He speaks quietly into the microphone, barely moving. The camera rises slowly and steadily from the floor to the level of his face.`
 
-#### A2 — Caller on the street (4–7 s)
+### 2. The caller on the street (4 s)
 
-- **Prompt:** `Evening paper city street, a paper man in his fifties walks along the sidewalk holding a phone to his ear, warm paper streetlights, he smiles thoughtfully.`
+- **What happens:** The man on the other end of the line. He walks down an evening street with the phone at his ear, thinks for a second and answers with a small smile.
 - **Camera:** medium shot, tracking alongside him.
 - **Line (caller):** "I'd call my mother more often."
+- **References:** `caller-sheet.png`
+- **Prompt:** `Evening paper city street with warm paper streetlights. A kind-looking paper man in his fifties in a brown overcoat and a mustard scarf walks along the sidewalk holding a phone to his ear. He looks up, thinks for a moment and smiles as he answers. Medium shot, the camera tracks alongside him. Behind him other paper passers-by walk in both directions, a paper bus passes on the road.`
 
-#### A3 — Camera keeps rising (7–11 s)
+### 3. The office is revealed, the call ends (7 s)
 
-- **Prompt:** `Camera rises to the operator's eye level, seen over his shoulder. He types the answer on a paper keyboard without any emotion, cold monitor glow on his paper face, darkness around.`
-- **Camera:** continues the rise from A1.
-- **Line (operator):** "Noted. Thank you for your feedback."
+- **What happens:** Back to the operator. He types the answer and thanks the caller. The camera lifts off him and rises to the ceiling: the lights come up and we see the whole office — clusters of desks, tired operators, each busy with something of his own. On the last line he presses a key.
+- **Camera:** from his eye level, rise and pull back to a top-down wide shot.
+- **Line (operator):** "Noted. Thank you for your feedback. Good luck in your next life."
+- **Sound:** office murmur fades in; everything cuts off on the key press.
+- **References:** `operator-4-sheet.png`, `operator-1-sheet.png`, `operator-2-sheet.png`, `operator-3-sheet.png`, `office-top-down.png`
+- **Prompt:** `A tired paper operator in a headset types on a paper keyboard, cold monitor glow on his face. The camera rises away from him to a top-down view as fluorescent tubes flicker on and reveal a dim call center: cross-shaped clusters of grey paper cubicles with monitors, keyboards and desk phones. Tired paper operators in headsets sit at the desks, each doing something different: one types and then leans back and stretches, one drinks coffee, one swivels slowly in his chair staring at the ceiling, one gets up and carries a stack of paper across the room, two chat by the wall. In the center the first operator presses a single key.`
 
-#### A4 — The office is revealed (11–15 s)
+### 4. The phone on the asphalt (4 s)
 
-- **Prompt:** `Camera rises above the operator into a top-down view and reveals a small dim call center: a cross-shaped cluster of four grey paper cubicles with monitors, keyboards and desk phones under one fluorescent tube. Tired paper operators in headsets sit at the desks, each busy with something different: one types and then leans back and stretches, one drinks coffee, one swivels slowly in his chair staring at the ceiling, one gets up and carries a stack of paper across the room. Two coworkers chat by the wall, one gestures with a cup. Cardboard boxes in the dark corners.`
-- **Camera:** rise and pull back to a top-down wide shot matching the location reference.
-- **Sound:** office murmur fades in.
-- **References:** `assets/locations/office-top-down.png`
+- **What happens:** White light fills the frame and fades. A phone lies on the wet road, screen still glowing. A leaf drifts past. We never see what happened to the man.
+- **Camera:** top-down close-up, very slow push in.
+- **Sound:** silence, one low hit.
+- **References:** `caller-sheet.png` (palette of the street scene)
+- **Prompt:** `Top-down close-up of a small black paper mobile phone lying on dark wet paper asphalt at night, a thin crack across its glowing screen, which shows the words "Call ended". Warm orange streetlight, a small paper leaf drifts slowly across the frame, the screen flickers once and goes dark. Very slow push in. No people.`
 
-#### A5 — End of the call (15–18 s)
+### 5. Mia's life: the bicycle (4 s)
 
-- **Prompt:** `Extreme close-up of a paper finger pressing a single key on a paper keyboard, cold teal light.`
-- **Line (operator, off-screen):** "Good luck in your next life."
-- **Line (caller, on the phone):** "My next wh—" — cut off by a click.
+- **What happens:** Hard cut into color and speed. Mia races through a sunny city on a bicycle, laughing, hair flying.
+- **Camera:** tracking alongside her, slightly ahead.
+- **Sound:** the beat kicks in.
+- **References:** `mia-sheet.png`
+- **Prompt:** `A paper young woman with long black paper hair, a yellow blazer and a coral skirt rides a paper bicycle fast through a sunny, colorful paper city, hair strips flying behind her, laughing. Vivid warm paper colors: yellow, coral, turquoise. The camera tracks alongside her. Paper pedestrians turn their heads, paper pigeons scatter, a paper dog runs after the bicycle for a moment.`
 
-#### A6 — After the call (18–20 s)
+### 6. Mia's life: the rooftop (5 s)
 
-- **Prompt:** `The paper man on the street lowers his phone, puzzled. Bright car headlights flood the frame from the side until it is completely white.` Then: `A paper phone lies on dark wet paper asphalt, screen glowing "Call ended", a paper leaf drifts past.`
-- **Sound:** the music cuts off on the key press, one second of silence.
-- **Notes:** the impact itself is never in frame.
-
-### Part B. Mia's life (20–31 s)
-
-Fast montage, about two seconds per shot, all in warm saturated paper. Reference for every shot: `assets/characters/mia-sheet.png`.
-
-#### B1 — Bicycle (20–22 s)
-
-- **Prompt:** `A paper young woman with long black paper hair, yellow blazer and coral skirt rides a paper bicycle fast through a sunny colorful paper city, hair strips flying, smiling wide.`
-
-#### B2 — Friends (22–24 s)
-
-- **Prompt:** `The same paper young woman laughing with paper friends at a crowded cafe table, paper cups, colorful paper confetti in the air.`
-
-#### B3 — Rooftop (24–26 s)
-
-- **Prompt:** `She dances on a paper rooftop at sunset under paper string lights, a paper city skyline behind her.`
-
-#### B4 — Sea (26–28 s)
-
-- **Prompt:** `She runs into a sea made of layered turquoise paper waves at dawn with her arms wide open.`
-
-#### B5 — Voice message (28–31 s)
-
-- **Prompt:** `She walks down a bright paper street holding her phone in front of her, recording a voice message, beaming, brown paper briefcase swinging in her other hand.`
+- **What happens:** Sunset, a rooftop with string lights, her friends dancing around her. She holds her phone up to record a message and shouts the news.
+- **Camera:** low angle, slow orbit around her.
 - **Line (Mia):** "I got the internship! I have no idea what they actually do!"
+- **References:** `mia-sheet.png`
+- **Prompt:** `Sunset on a paper rooftop under strings of glowing paper lights, a paper city skyline behind. The paper young woman in the yellow blazer and coral skirt dances among her paper friends, then holds her phone up in front of her and shouts happily into it. Around her every friend does something different: one dances with arms raised, one pours a drink into a paper cup, two laugh together, one waves at the phone. Low angle, the camera slowly orbits her. Orange, coral and pink paper sky.`
 
-### Part C. First day (31–41 s)
+### 7. First day: the door and the boss (7 s)
 
-#### C1 — The door (31–34 s)
-
-- **Prompt:** `A paper door opens into the dark grey-green call center. The paper young woman in the yellow blazer and coral skirt steps in with her brown briefcase — the only colored figure in a monochrome paper world, lit by cold teal fluorescent light. In the foreground the office goes on living: one operator talks on a call and nods, another nods off over his keyboard and jolts awake, a third walks past with a stack of paper. Nobody notices her.`
-- **Sound:** the beat is muffled, as if a door closed on it.
-- **References:** `assets/characters/mia-sheet.png`
-
-#### C2 — Walking with the boss (34–38 s)
-
-- **Prompt:** `She walks past the paper cubicles next to a heavy bald paper boss in a grey suit and tie, who gestures lazily at the operators. Tracking shot from behind them. The operators they pass are all doing different things: one ends a call and crosses a line off a paper list, one rubs his eyes, one drinks coffee, one swivels in his chair.`
+- **What happens:** The music is cut off by a closing door. Mia stands in the grey office — the only color in it. The boss walks her past the cubicles and explains the job as if it were selling insurance. Around them the office goes on living; nobody looks up.
+- **Camera:** starts on the door as she enters, then tracks behind the two of them along the desks.
 - **Line (boss):** "It's simple. We call. We ask how their life went. We write it down."
 - **Line (Mia):** "And then?"
-- **References:** `assets/characters/mia-sheet.png`, `assets/characters/boss-sheet.png`
+- **Line (boss):** "Then — the next call."
+- **References:** `mia-sheet.png`, `boss-sheet.png`, `operator-1-sheet.png`, `operator-2-sheet.png`, `operator-3-sheet.png`, `office-top-down.png`
+- **Prompt:** `A dim grey-green paper call center lit by cold teal fluorescent light. A paper young woman in a yellow blazer and coral skirt with a brown briefcase, the only colored figure in a monochrome paper world, walks past the cubicles beside a heavy bald paper boss in a grey suit, who gestures lazily at the desks as he talks. The camera tracks behind them. The operators they pass are each doing something different: one ends a call and crosses a line off a paper list, one rubs his eyes, one drinks coffee, one nods off over his keyboard and jolts awake. Nobody looks at her.`
 
-#### C3 — Operators' faces (38–41 s)
+### 8. The CALL key (6 s)
 
-- **Prompt:** `Slow pan across exhausted grey paper operators in headsets staring at their monitors, dark bags under their eyes. Each is caught in his own small motion: one types, one yawns, one stirs a paper cup. One of them glances at the camera and looks away.`
-- **Line (boss, off-screen):** "Then — the next call."
-
-### Part D. The button (41–48 s)
-
-#### D1 — Texting (41–44 s)
-
-- **Prompt:** `She sits down at an empty grey paper cubicle and quickly types on her mobile phone, smiling. Her brown paper briefcase stands on the desk next to a paper desk phone.`
-- **Text on her phone screen:** "day one. everyone here looks like a zombie 😅"
-
-#### D2 — Headset (44–46 s)
-
-- **Prompt:** `She drops her mobile phone into the briefcase, puts on a paper headset and looks down at the desk phone with one large key labeled "CALL".`
-
-#### D3 — The press (46–48 s)
-
-- **Prompt:** `Extreme close-up: her paper finger presses the large "CALL" key on the paper desk phone, the key lights up.`
+- **What happens:** Mia at her own desk. She drops her mobile into the briefcase, puts on the headset, takes a breath, and presses the big CALL key on the desk phone. It lights up.
+- **Camera:** medium close-up from the side of the desk, ending on her finger on the key.
 - **Sound:** a dial tone in the headset.
+- **References:** `mia-sheet.png`, `office-top-down.png`
+- **Prompt:** `The paper young woman in the yellow blazer sits at a grey paper cubicle with a monitor and a paper desk phone that has one large key labeled "CALL". She drops her mobile phone into the brown briefcase standing on the desk, puts on a black paper headset, and presses the large key with one finger; the key lights up. Medium close-up from the side of the desk, the camera moves in toward her hand. In the background other operators keep working, one stretching, one typing.`
 
-### Part E. The call (48–56 s)
+### 9. Unknown (5 s)
 
-#### E1 — Vibration (48–50 s)
+- **What happens:** The music is gone. The briefcase on her desk starts to tremble. She frowns, reaches in and takes out her phone. The screen says "Unknown".
+- **Camera:** close-up on the briefcase, then tilting up to the phone in her hand.
+- **Sound:** only the vibration.
+- **References:** `mia-sheet.png`
+- **Prompt:** `Close-up of a brown paper briefcase on a grey paper desk. It starts vibrating and slides slightly across the desk. A paper hand in a yellow sleeve reaches in and takes out a mobile phone; the glowing screen shows an incoming call from "Unknown". The camera tilts up from the briefcase to the phone. Cold teal office light, dark background out of focus.`
 
-- **Prompt:** `Close-up of her brown paper briefcase on the grey desk. Something inside starts vibrating, the briefcase trembles and slides slightly across the paper surface.`
-- **Sound:** the music disappears, only the vibration remains.
+### 10. Her own voice (6 s)
 
-#### E2 — Unknown (50–52 s)
-
-- **Prompt:** `She takes her mobile phone out of the briefcase. The screen shows an incoming call from "Unknown". Her paper smile is gone.`
-
-#### E3 — Silence (52–54 s)
-
-- **Prompt:** `She slowly raises the mobile phone to her ear while still wearing the headset. Close-up on her face, the dark office behind her out of focus.`
-- **Sound:** total silence.
-
-#### E4 — Her own voice (54–56 s)
-
-- **Prompt:** `Extreme close-up of her big paper eyes widening in realization. The yellow of her blazer slowly fades to grey.`
+- **What happens:** Still wearing the headset, she slowly raises the mobile to her ear. Silence. She says hello — and hears her own voice answer in the headset. Her eyes widen. The yellow of her blazer drains to grey. Cut to black.
+- **Camera:** close-up on her face, very slow push in.
 - **Line (Mia, into the mobile):** "Hello?.."
-- **Sound:** in the headset, a beat later, her own voice: "Hello?.."
+- **Sound:** total silence; then, a beat later, her own voice in the headset: "Hello?.."
+- **References:** `mia-sheet.png`
+- **Prompt:** `Close-up of the paper young woman wearing a black paper headset. She slowly raises a mobile phone to her ear and says one quiet word. A moment later her big paper eyes widen in realization and she freezes. The yellow of her blazer slowly fades to grey. Very slow push in on her face, the dark office behind her out of focus, cold teal light.`
 
-### Part F. Title card (56–60 s)
+### Title card (4 s)
 
 - Hard cut to black on her inhale.
 - The title in white paper letters on black, a single hit in the music.

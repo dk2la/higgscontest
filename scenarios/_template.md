@@ -1,28 +1,28 @@
-# Название сценария
+# Scenario title
 
-- **Статус:** черновик | готов к генерации | сгенерирован
-- **Модель / режим Higgsfield:**
-- **Формат:** соотношение сторон, длительность
+- **Status:** draft | ready to generate | generated
+- **Higgsfield model / mode:**
+- **Format:** aspect ratio, duration
 
-## Идея
+## Idea
 
-Коротко: что происходит и какое ощущение должно остаться.
+In short: what happens and what feeling should remain.
 
-## Ассеты
+## Assets
 
 - `assets/characters/...`
 - `assets/locations/...`
 
-## Шоты
+## Shots
 
-### Шот 1
+### Shot 1
 
-- **Промпт:**
-- **Движение камеры:**
-- **Референсы:**
-- **Длительность:**
-- **Заметки:**
+- **Prompt:**
+- **Camera:**
+- **References:**
+- **Duration:**
+- **Notes:**
 
-## Результаты
+## Results
 
-Ссылки на сгенерированные варианты и выбранный дубль.
+Links to generated takes and the selected one.

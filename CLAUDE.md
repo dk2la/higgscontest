@@ -27,3 +27,7 @@ Asset file names: lowercase Latin letters, digits and hyphens.
 ## Generation constraints
 
 - The video model generates clips of at least 4 seconds. Shots that are shorter in the edit are generated at 4 seconds and trimmed, so scenarios list edit lengths and generation lengths separately.
+
+## Direction
+
+- Background characters are alive. In any wide shot every visible person does something different, at a different moment; nobody is frozen and no two people move in sync. Prompts for wide shots name concrete background actions.

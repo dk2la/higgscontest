@@ -13,13 +13,18 @@ One file per asset. Each file contains only the prompt text, ready to paste into
 - `assets/characters/mia-sheet.png`
 - `assets/characters/boss-sheet.png`
 - `assets/locations/office-top-down.png`
+- `assets/characters/operator-1-sheet.png` — tall and thin; background operator
+- `assets/characters/operator-2-sheet.png` — slouching, three-quarter view; background operator
+- `assets/characters/operator-3-sheet.png` — stocky and balding; background operator
+- `assets/characters/operator-4-sheet.png` — medium build; the hero operator of the opening scene
+- `assets/characters/caller-sheet.png`
 
 ## To generate
 
 | # | Asset | Prompt | Save as | References | Used in | Status |
 |---|-------|--------|---------|------------|---------|--------|
-| 1 | Operator sheet | [`01-operator-sheet.md`](01-operator-sheet.md) | `assets/characters/operator-sheet.png` | `assets/characters/boss-sheet.png` (style and layout) | A1, A3, A4, A5, C3 | to do |
-| 2 | Caller sheet | [`02-caller-sheet.md`](02-caller-sheet.md) | `assets/characters/caller-sheet.png` | `assets/characters/boss-sheet.png` (style and layout) | A2, A6 | to do |
+| 1 | Operator sheet | [`01-operator-sheet.md`](01-operator-sheet.md) | `assets/characters/operator-1-sheet.png` … `operator-4-sheet.png` | `assets/characters/boss-sheet.png` (style and layout) | A1, A3, A4, A5, C3 | done |
+| 2 | Caller sheet | [`02-caller-sheet.md`](02-caller-sheet.md) | `assets/characters/caller-sheet.png` | `assets/characters/boss-sheet.png` (style and layout) | A2, A6 | done |
 | 3 | Office, floor level | [`03-office-floor-level.md`](03-office-floor-level.md) | `assets/locations/office-floor-level.png` | `assets/locations/office-top-down.png` | A1 (opening frame of the trailer) | to do |
 | 4 | Office, eye level | [`04-office-eye-level.md`](04-office-eye-level.md) | `assets/locations/office-eye-level.png` | `assets/locations/office-top-down.png` | C1, C2, C3 | to do |
 | 5 | Mia's cubicle | [`05-mia-cubicle.md`](05-mia-cubicle.md) | `assets/locations/mia-cubicle.png` | `assets/locations/office-top-down.png` | D1, D2, D3, E1, E2, E3 | to do |

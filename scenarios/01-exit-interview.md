@@ -21,6 +21,23 @@ The viewer should leave with one feeling: she has just called herself — and sh
 - **Death is never shown:** only headlights, a cut in the sound and a dropped phone. Stronger, and safe for moderation.
 - **Faces:** mouths are flat paper shapes, so lip-sync is fragile. Dialogue is placed off-screen, over backs, hands and props wherever possible.
 
+## Background life
+
+Every wide shot of the office must feel inhabited. Each visible operator does something different, at a different moment; nobody is frozen and no two people move in sync.
+
+Video models tend to leave background figures static, so every wide-shot prompt names three or four concrete background actions from this list:
+
+- talks on a call, nodding slowly, then rubs his eyes
+- types, stops, leans back in the chair and stretches
+- drinks coffee and puts the cup down
+- swivels slowly in the chair, staring at the ceiling
+- nods off over the keyboard, then jolts awake
+- ends a call, crosses a line off a paper list, presses the call key again
+- gets up and carries a stack of paper across the room
+- two coworkers chat by the wall, one gestures with a cup
+
+The four operator sheets give the background its variety: `operator-4-sheet.png` is the hero of the opening scene, `operator-1-sheet.png`, `operator-2-sheet.png` and `operator-3-sheet.png` sit at the other desks.
+
 ## Sound
 
 | Segment | Music and effects |
@@ -36,7 +53,8 @@ The viewer should leave with one feeling: she has just called herself — and sh
 
 - **Mia (working name)** — intern, about 22. Long black paper hair, yellow blazer, coral skirt, brown paper briefcase, big curious eyes. Always in motion. Reference: `assets/characters/mia-sheet.png`.
 - **Boss** — heavy bald man in a grey suit and tie, dark bags under half-closed eyes. Explains the job as if it were selling insurance. Reference: `assets/characters/boss-sheet.png`.
-- **Operator** — a man of about 40 in a headset with a microphone, grey shirt, exhausted, speaks evenly and politely, as if from a script. Sheet not made yet.
+- **Operator** — a man of about 40 in a headset with a microphone, grey shirt, exhausted, speaks evenly and politely, as if from a script. Reference: `assets/characters/operator-4-sheet.png`.
+- **Background operators** — three more tired men in headsets, each with his own build and habits. References: `assets/characters/operator-1-sheet.png`, `operator-2-sheet.png`, `operator-3-sheet.png`.
 - **Caller** — a man of about 50 on an evening street. Sheet not made yet.
 
 ## Assets
@@ -112,7 +130,7 @@ The model generates clips of at least 4 seconds. Every shot is therefore generat
 
 #### A4 — The office is revealed (11–15 s)
 
-- **Prompt:** `Camera rises above the operator into a top-down view and reveals a small dim call center: a cross-shaped cluster of four grey paper cubicles with monitors, keyboards and desk phones under one fluorescent tube. Tired paper operators in headsets sit at the desks, one drinks coffee, two chat quietly. Cardboard boxes in the dark corners.`
+- **Prompt:** `Camera rises above the operator into a top-down view and reveals a small dim call center: a cross-shaped cluster of four grey paper cubicles with monitors, keyboards and desk phones under one fluorescent tube. Tired paper operators in headsets sit at the desks, each busy with something different: one types and then leans back and stretches, one drinks coffee, one swivels slowly in his chair staring at the ceiling, one gets up and carries a stack of paper across the room. Two coworkers chat by the wall, one gestures with a cup. Cardboard boxes in the dark corners.`
 - **Camera:** rise and pull back to a top-down wide shot matching the location reference.
 - **Sound:** office murmur fades in.
 - **References:** `assets/locations/office-top-down.png`
@@ -158,20 +176,20 @@ Fast montage, about two seconds per shot, all in warm saturated paper. Reference
 
 #### C1 — The door (31–34 s)
 
-- **Prompt:** `A paper door opens into the dark grey-green call center. The paper young woman in the yellow blazer and coral skirt steps in with her brown briefcase — the only colored figure in a monochrome paper world, lit by cold teal fluorescent light.`
+- **Prompt:** `A paper door opens into the dark grey-green call center. The paper young woman in the yellow blazer and coral skirt steps in with her brown briefcase — the only colored figure in a monochrome paper world, lit by cold teal fluorescent light. In the foreground the office goes on living: one operator talks on a call and nods, another nods off over his keyboard and jolts awake, a third walks past with a stack of paper. Nobody notices her.`
 - **Sound:** the beat is muffled, as if a door closed on it.
 - **References:** `assets/characters/mia-sheet.png`
 
 #### C2 — Walking with the boss (34–38 s)
 
-- **Prompt:** `She walks past the paper cubicles next to a heavy bald paper boss in a grey suit and tie, who gestures lazily at the operators. Tracking shot from behind them.`
+- **Prompt:** `She walks past the paper cubicles next to a heavy bald paper boss in a grey suit and tie, who gestures lazily at the operators. Tracking shot from behind them. The operators they pass are all doing different things: one ends a call and crosses a line off a paper list, one rubs his eyes, one drinks coffee, one swivels in his chair.`
 - **Line (boss):** "It's simple. We call. We ask how their life went. We write it down."
 - **Line (Mia):** "And then?"
 - **References:** `assets/characters/mia-sheet.png`, `assets/characters/boss-sheet.png`
 
 #### C3 — Operators' faces (38–41 s)
 
-- **Prompt:** `Slow pan across exhausted grey paper operators in headsets staring at their monitors, dark bags under their eyes. One of them glances at the camera and looks away.`
+- **Prompt:** `Slow pan across exhausted grey paper operators in headsets staring at their monitors, dark bags under their eyes. Each is caught in his own small motion: one types, one yawns, one stirs a paper cup. One of them glances at the camera and looks away.`
 - **Line (boss, off-screen):** "Then — the next call."
 
 ### Part D. The button (41–48 s)

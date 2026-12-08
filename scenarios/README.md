@@ -1,3 +1,3 @@
-# Сценарии
+# Scenarios
 
-Один файл — один сценарий генерации. Новый сценарий создаётся копированием `_template.md` в `NN-короткое-название.md`.
+One file per scenario. Create a new one by copying `_template.md` to `NN-short-name.md`.

@@ -1,31 +1,31 @@
 # higgscontest
 
-Ассеты и сценарии для генерации в Higgsfield AI.
+Assets and scenarios for video generation in Higgsfield AI.
 
-## Структура
+## Structure
 
 ```
-assets/              исходные материалы для генерации
-  characters/        персонажи (референсы, листы персонажей)
-  locations/         локации и фоны
-  props/             предметы и реквизит
-  references/        стилевые референсы, мудборды
-scenarios/           сценарии генерации
-  _template.md       шаблон сценария
+assets/              source material for generation
+  characters/        character sheets and references
+  locations/         locations and backgrounds
+  props/             objects and props
+  references/        style references, moodboards
+scenarios/           generation scenarios
+  _template.md       scenario template
 ```
 
-## Ветки
+## Branches
 
-| Ветка       | Назначение                                             |
-|-------------|--------------------------------------------------------|
-| `master`    | стабильная версия; изменения попадают только через PR  |
-| `develop`   | интеграционная ветка, из неё открывается PR в `master` |
-| `scenarios` | работа над сценариями                                  |
-| `assets`    | работа над ассетами                                    |
+| Branch      | Purpose                                            |
+|-------------|----------------------------------------------------|
+| `master`    | stable version; changes arrive only through a PR   |
+| `develop`   | integration branch; PRs to `master` open from here |
+| `scenarios` | scenario work                                      |
+| `assets`    | asset work                                         |
 
-Поток изменений: `scenarios` / `assets` → `develop` → PR → `master`.
+Flow: `scenarios` / `assets` → `develop` → PR → `master`.
 
-## Именование
+## Naming
 
-- Сценарии: `scenarios/NN-короткое-название.md` (например, `01-intro.md`).
-- Ассеты: латиница, нижний регистр, дефисы: `assets/characters/hero-front.png`.
+- Scenarios: `scenarios/NN-short-name.md` (for example, `01-intro.md`).
+- Assets: lowercase Latin letters, digits and hyphens: `assets/characters/hero-front.png`.

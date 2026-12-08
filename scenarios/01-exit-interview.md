@@ -1,192 +1,206 @@
-# Exit Interview (рабочее название)
+# Exit Interview (working title)
 
-- **Статус:** черновик
-- **Модель / режим Higgsfield:** не выбраны
-- **Формат:** 16:9, 55–60 секунд, трейлер
-- **Слоган:** «Ваш отзыв очень важен для нас.»
+- **Status:** draft
+- **Higgsfield model / mode:** not chosen yet
+- **Format:** 16:9, 55–60 seconds, trailer
+- **Tagline:** "Your feedback is very important to us."
 
-## Идея
+## Idea
 
-Колл-центр, который звонит людям за минуту до смерти и собирает фидбек о прожитой жизни: как прошла, что бы поменяли, хотят ли переродиться. Оператор не знает, кому звонит, — он просто нажимает кнопку. Девушка, которая обожает свою жизнь, приходит туда на стажировку, и её первый звонок попадает на её собственный телефон.
+A call center phones people one minute before they die and collects feedback on the life they lived: how it went, what they would change, whether they would like to be reborn. Operators never know who they are calling — they just press a button. A young woman who is in love with her life joins as an intern, and her very first call rings her own phone.
 
-Зритель должен уйти с одним ощущением: она только что позвонила себе — и знает, что бывает после звонка.
+The viewer should leave with one feeling: she has just called herself — and she knows what happens after the call.
 
-## Визуальный язык
+## Visual language
 
-- **Стиль:** бумажная аппликация, слоистые вырезанные фигуры, видимая фактура бумаги, мягкие тени между слоями, лёгкий эффект покадровой анимации.
-- **Офис:** тёмные тона, серо-синяя и графитовая бумага. Свет точечный, от ламп и мониторов.
-- **Жизнь героини:** насыщенные цвета — коралловый, жёлтый, бирюзовый.
-- **Главный приём:** героиня остаётся единственным цветным пятном в сером офисе. В последнем кадре цвет начинает из неё уходить.
-- **Смерть не показываем:** только свет фар, обрыв звука и упавший телефон. Так сильнее и безопаснее для модерации.
+- **Style:** handmade 3D papercraft. Characters are folded, faceted paper figures with flat paper-sticker eyes and mouths; every surface shows creases, wrinkles and paper grain. Shot like a miniature physical set with a real camera and shallow depth of field.
+- **World:** crumpled dark green paper backdrop, visible in every location.
+- **Office:** grey-blue paper furniture, cold teal light from a single fluorescent tube and from monitors, deep shadows.
+- **Mia's life:** the same paper world, but built from warm saturated paper — yellow, coral, turquoise — under soft sunlight.
+- **Main device:** Mia's yellow blazer and coral skirt are the only colors in the grey office. In the final shot the color starts draining out of her.
+- **Death is never shown:** only headlights, a cut in the sound and a dropped phone. Stronger, and safe for moderation.
+- **Faces:** mouths are flat paper shapes, so lip-sync is fragile. Dialogue is placed off-screen, over backs, hands and props wherever possible.
 
-## Звук
+## Sound
 
-| Отрезок | Музыка и шумы |
-|---------|---------------|
-| 0–11 с  | Почти тишина: гул лампы, голос оператора, низкий пульс |
-| 11–20 с | Проявляется гул офиса, пульс нарастает, обрывается на нажатии клавиши |
-| 20–31 с | Резкий контраст: живой, быстрый бит под монтаж жизни |
-| 31–48 с | Бит глохнет, возвращается давящий низкий пульс, тикают клавиатуры |
-| 48–56 с | Только вибрация телефона, потом полная тишина |
-| 56–60 с | Один удар на титре |
+| Segment | Music and effects |
+|---------|-------------------|
+| 0–11 s  | Near silence: fluorescent hum, the operator's voice, a low pulse |
+| 11–20 s | Office murmur fades in, the pulse grows, cuts off on the key press |
+| 20–31 s | Hard contrast: a fast, bright beat under the life montage |
+| 31–48 s | The beat is muffled, the heavy low pulse returns, keyboards tick |
+| 48–56 s | Only the phone vibrating, then total silence |
+| 56–60 s | A single hit on the title card |
 
-## Персонажи
+## Characters
 
-- **Ася (рабочее имя)** — стажёрка, около 22 лет. Яркая одежда, живая мимика, всё время в движении.
-- **Оператор** — мужчина около 40 лет, уставший, говорит ровно и вежливо, как по скрипту.
-- **Босс** — сухой, доброжелательный, объясняет работу так, будто это продажа страховок.
-- **Абонент** — мужчина около 50 лет на вечерней улице.
+- **Mia (working name)** — intern, about 22. Long black paper hair, yellow blazer, coral skirt, brown paper briefcase, big curious eyes. Always in motion. Reference: `assets/characters/mia-sheet.png`.
+- **Boss** — heavy bald man in a grey suit and tie, dark bags under half-closed eyes. Explains the job as if it were selling insurance. Reference: `assets/characters/boss-sheet.png`.
+- **Operator** — a man of about 40 in a headset with a microphone, grey shirt, exhausted, speaks evenly and politely, as if from a script. Sheet not made yet.
+- **Caller** — a man of about 50 on an evening street. Sheet not made yet.
 
-## Ассеты, которые нужно подготовить
+## Assets
 
-- `assets/characters/` — листы персонажей: Ася, оператор, босс, абонент
-- `assets/locations/` — офис колл-центра (общий план и рабочее место), вечерняя улица
-- `assets/props/` — гарнитура, пульт с кнопкой «Позвонить», телефон Аси
-- `assets/references/` — стилевые референсы бумажной аппликации и тёмного офиса
+Ready:
 
-## Общий стилевой блок для промптов
+- `assets/characters/mia-sheet.png`
+- `assets/characters/boss-sheet.png`
+- `assets/locations/office-top-down.png`
 
-Добавляется в конец каждого промпта:
+To make:
+
+- `assets/characters/` — operator sheet, caller sheet
+- `assets/locations/` — office at eye level and from the floor, evening street, Mia's life locations (city street, cafe, rooftop, seashore)
+- `assets/props/` — headset, desk phone with a "CALL" key, Mia's mobile phone
+
+## Shared style block
+
+Appended to the end of every prompt:
 
 ```
-paper cutout animation style, layered handcrafted paper figures, visible paper
-texture and fibers, soft shadows between paper layers, subtle stop-motion feel,
-cinematic lighting, shallow depth of field
+handmade 3D papercraft world, folded faceted paper figures with flat paper-cutout
+eyes and mouths, visible creases, wrinkles and paper grain, crumpled dark green
+paper backdrop, miniature physical set, macro photography, shallow depth of field,
+subtle stop-motion feel
 ```
 
-## Шоты
+## Shots
 
-### Часть A. Холодное открытие (0–20 с)
+### Part A. Cold open (0–20 s)
 
-#### A1 — Оператор, вид с пола (0–4 с)
+#### A1 — Operator from the floor (0–4 s)
 
-- **Промпт:** `Extreme low angle from floor level, wide-angle lens. A tired male call-center operator in a headset with microphone sits at a desk, lit by a single pool of light, everything around him in total darkness. Dark graphite and blue-grey paper tones.`
-- **Камера:** медленно поднимается от пола.
-- **Реплика (оператор):** «…и последний вопрос. Если бы вы могли прожить её заново — вы бы что-нибудь изменили?»
+- **Prompt:** `Extreme low angle from floor level, wide-angle lens. A tired paper operator in a headset with a microphone sits at a grey paper desk with a monitor and a desk phone, lit by a single cold pool of light from a fluorescent tube above. Everything around him is in total darkness.`
+- **Camera:** slowly rises from the floor.
+- **Line (operator):** "…and one last question. If you could live it all again — would you change anything?"
+- **References:** `assets/locations/office-top-down.png`
 
-#### A2 — Абонент на улице (4–7 с)
+#### A2 — Caller on the street (4–7 s)
 
-- **Промпт:** `Evening city street, a man in his fifties walks along the sidewalk holding a phone to his ear, warm streetlights, he smiles thoughtfully.`
-- **Камера:** средний план, идёт рядом с ним.
-- **Реплика (абонент):** «Я бы чаще звонил маме.»
+- **Prompt:** `Evening paper city street, a paper man in his fifties walks along the sidewalk holding a phone to his ear, warm paper streetlights, he smiles thoughtfully.`
+- **Camera:** medium shot, tracking alongside him.
+- **Line (caller):** "I'd call my mother more often."
 
-#### A3 — Камера поднимается (7–11 с)
+#### A3 — Camera keeps rising (7–11 s)
 
-- **Промпт:** `Camera keeps rising to the operator's eye level. He types the answer on a keyboard without any emotion, monitor glow on his face, darkness around.`
-- **Камера:** продолжает подъём из A1, до уровня лица.
-- **Реплика (оператор):** «Записал. Спасибо за ваш фидбек.»
+- **Prompt:** `Camera rises to the operator's eye level, seen over his shoulder. He types the answer on a paper keyboard without any emotion, cold monitor glow on his paper face, darkness around.`
+- **Camera:** continues the rise from A1.
+- **Line (operator):** "Noted. Thank you for your feedback."
 
-#### A4 — Открывается офис (11–15 с)
+#### A4 — The office is revealed (11–15 s)
 
-- **Промпт:** `Camera rises above the operator and reveals a small dim call-center office: rows of desks, tired operators in headsets, someone drinking coffee, two coworkers chatting, monitors glowing in the dark.`
-- **Камера:** подъём и отъезд, общий план.
-- **Звук:** появляется гул офиса.
+- **Prompt:** `Camera rises above the operator into a top-down view and reveals a small dim call center: a cross-shaped cluster of four grey paper cubicles with monitors, keyboards and desk phones under one fluorescent tube. Tired paper operators in headsets sit at the desks, one drinks coffee, two chat quietly. Cardboard boxes in the dark corners.`
+- **Camera:** rise and pull back to a top-down wide shot matching the location reference.
+- **Sound:** office murmur fades in.
+- **References:** `assets/locations/office-top-down.png`
 
-#### A5 — Конец звонка (15–18 с)
+#### A5 — End of the call (15–18 s)
 
-- **Промпт:** `Close-up of the operator's face, then his finger pressing a single key on the keyboard.`
-- **Реплика (оператор):** «Удачи вам в следующей жизни.»
-- **Реплика (абонент, в трубке):** «В какой?..» — обрывается щелчком.
+- **Prompt:** `Extreme close-up of a paper finger pressing a single key on a paper keyboard, cold teal light.`
+- **Line (operator, off-screen):** "Good luck in your next life."
+- **Line (caller, on the phone):** "My next wh—" — cut off by a click.
 
-#### A6 — После звонка (18–20 с)
+#### A6 — After the call (18–20 s)
 
-- **Промпт:** `The man on the street lowers his phone, puzzled. Bright car headlights flood the frame from the side until it is completely white.` Затем: `A phone lies on wet asphalt, screen glowing "Call ended", a paper leaf drifts past.`
-- **Звук:** на нажатии клавиши музыка обрывается, секунда тишины.
-- **Заметки:** самого наезда в кадре нет.
+- **Prompt:** `The paper man on the street lowers his phone, puzzled. Bright car headlights flood the frame from the side until it is completely white.` Then: `A paper phone lies on dark wet paper asphalt, screen glowing "Call ended", a paper leaf drifts past.`
+- **Sound:** the music cuts off on the key press, one second of silence.
+- **Notes:** the impact itself is never in frame.
 
-### Часть B. Жизнь Аси (20–31 с)
+### Part B. Mia's life (20–31 s)
 
-Быстрый монтаж, по 2 секунды на кадр, всё в ярких цветах.
+Fast montage, about two seconds per shot, all in warm saturated paper. Reference for every shot: `assets/characters/mia-sheet.png`.
 
-#### B1 — Велосипед (20–22 с)
+#### B1 — Bicycle (20–22 s)
 
-- **Промпт:** `A young woman in a bright coral jacket rides a bicycle fast through a sunny colorful city, hair flying, laughing. Vivid saturated paper colors.`
+- **Prompt:** `A paper young woman with long black paper hair, yellow blazer and coral skirt rides a paper bicycle fast through a sunny colorful paper city, hair strips flying, smiling wide.`
 
-#### B2 — Друзья (22–24 с)
+#### B2 — Friends (22–24 s)
 
-- **Промпт:** `The same young woman laughing with friends at a crowded cafe table, hands, cups, confetti of colorful paper.`
+- **Prompt:** `The same paper young woman laughing with paper friends at a crowded cafe table, paper cups, colorful paper confetti in the air.`
 
-#### B3 — Крыша (24–26 с)
+#### B3 — Rooftop (24–26 s)
 
-- **Промпт:** `She dances on a rooftop at sunset with string lights, city skyline behind her.`
+- **Prompt:** `She dances on a paper rooftop at sunset under paper string lights, a paper city skyline behind her.`
 
-#### B4 — Море (26–28 с)
+#### B4 — Sea (26–28 s)
 
-- **Промпт:** `She runs into the sea at dawn with her arms wide open, paper waves splashing.`
+- **Prompt:** `She runs into a sea made of layered turquoise paper waves at dawn with her arms wide open.`
 
-#### B5 — Голосовое (28–31 с)
+#### B5 — Voice message (28–31 s)
 
-- **Промпт:** `She walks down a bright street recording a voice message on her phone, beaming.`
-- **Реплика (Ася):** «Меня взяли на стажировку! Понятия не имею, чем они занимаются!»
+- **Prompt:** `She walks down a bright paper street holding her phone in front of her, recording a voice message, beaming, brown paper briefcase swinging in her other hand.`
+- **Line (Mia):** "I got the internship! I have no idea what they actually do!"
 
-### Часть C. Первый день (31–41 с)
+### Part C. First day (31–41 s)
 
-#### C1 — Дверь (31–34 с)
+#### C1 — The door (31–34 s)
 
-- **Промпт:** `A door opens into the dark grey call-center office. The young woman in the coral jacket steps in — the only colored figure in a monochrome paper world.`
-- **Звук:** бит глохнет, как будто закрыли дверь.
+- **Prompt:** `A paper door opens into the dark grey-green call center. The paper young woman in the yellow blazer and coral skirt steps in with her brown briefcase — the only colored figure in a monochrome paper world, lit by cold teal fluorescent light.`
+- **Sound:** the beat is muffled, as if a door closed on it.
+- **References:** `assets/characters/mia-sheet.png`
 
-#### C2 — Проход с боссом (34–38 с)
+#### C2 — Walking with the boss (34–38 s)
 
-- **Промпт:** `She walks between rows of desks next to a dry, neatly dressed boss who gestures at the operators. Tracking shot from the front.`
-- **Реплика (босс):** «Всё просто. Звоним, спрашиваем, как прошла жизнь, записываем.»
-- **Реплика (Ася):** «А потом?»
+- **Prompt:** `She walks past the paper cubicles next to a heavy bald paper boss in a grey suit and tie, who gestures lazily at the operators. Tracking shot from behind them.`
+- **Line (boss):** "It's simple. We call. We ask how their life went. We write it down."
+- **Line (Mia):** "And then?"
+- **References:** `assets/characters/mia-sheet.png`, `assets/characters/boss-sheet.png`
 
-#### C3 — Лица операторов (38–41 с)
+#### C3 — Operators' faces (38–41 s)
 
-- **Промпт:** `Slow pan across exhausted operators in headsets staring at their monitors, grey paper faces, one of them glances at her and looks away.`
-- **Реплика (босс, за кадром):** «А потом — следующий звонок.»
+- **Prompt:** `Slow pan across exhausted grey paper operators in headsets staring at their monitors, dark bags under their eyes. One of them glances at the camera and looks away.`
+- **Line (boss, off-screen):** "Then — the next call."
 
-### Часть D. Кнопка (41–48 с)
+### Part D. The button (41–48 s)
 
-#### D1 — Переписка (41–44 с)
+#### D1 — Texting (41–44 s)
 
-- **Промпт:** `She sits down at an empty desk and quickly texts on her phone, smiling. Her bright bag stands on the desk.`
-- **Текст на экране телефона:** «первый день. тут все как зомби 😅»
+- **Prompt:** `She sits down at an empty grey paper cubicle and quickly types on her mobile phone, smiling. Her brown paper briefcase stands on the desk next to a paper desk phone.`
+- **Text on her phone screen:** "day one. everyone here looks like a zombie 😅"
 
-#### D2 — Гарнитура (44–46 с)
+#### D2 — Headset (44–46 s)
 
-- **Промпт:** `She puts the phone into her bag, puts on a headset and looks at a console with one large button labeled "CALL".`
+- **Prompt:** `She drops her mobile phone into the briefcase, puts on a paper headset and looks down at the desk phone with one large key labeled "CALL".`
 
-#### D3 — Нажатие (46–48 с)
+#### D3 — The press (46–48 s)
 
-- **Промпт:** `Extreme close-up: her finger with bright nail polish presses the large "CALL" button, the button lights up.`
-- **Звук:** гудок в гарнитуре.
+- **Prompt:** `Extreme close-up: her paper finger presses the large "CALL" key on the paper desk phone, the key lights up.`
+- **Sound:** a dial tone in the headset.
 
-### Часть E. Звонок (48–56 с)
+### Part E. The call (48–56 s)
 
-#### E1 — Вибрация (48–50 с)
+#### E1 — Vibration (48–50 s)
 
-- **Промпт:** `Close-up of her bright bag on the desk. Something inside starts vibrating, the bag trembles on the paper surface.`
-- **Звук:** музыка пропадает, остаётся только вибрация.
+- **Prompt:** `Close-up of her brown paper briefcase on the grey desk. Something inside starts vibrating, the briefcase trembles and slides slightly across the paper surface.`
+- **Sound:** the music disappears, only the vibration remains.
 
-#### E2 — Unknown (50–52 с)
+#### E2 — Unknown (50–52 s)
 
-- **Промпт:** `She takes out her phone. The screen shows an incoming call from "Unknown". Her smile fades.`
+- **Prompt:** `She takes her mobile phone out of the briefcase. The screen shows an incoming call from "Unknown". Her paper smile is gone.`
 
-#### E3 — Тишина (52–54 с)
+#### E3 — Silence (52–54 s)
 
-- **Промпт:** `She slowly raises the phone to her ear while still wearing the headset. Close-up on her face, the office behind her out of focus.`
-- **Звук:** полная тишина.
+- **Prompt:** `She slowly raises the mobile phone to her ear while still wearing the headset. Close-up on her face, the dark office behind her out of focus.`
+- **Sound:** total silence.
 
-#### E4 — Свой голос (54–56 с)
+#### E4 — Her own voice (54–56 s)
 
-- **Промпт:** `Extreme close-up of her eyes widening in realization. The coral color of her jacket begins to fade to grey.`
-- **Реплика (Ася, в телефон):** «Добрый день…»
-- **Звук:** в гарнитуре с небольшой задержкой её же голос: «Добрый день…»
+- **Prompt:** `Extreme close-up of her big paper eyes widening in realization. The yellow of her blazer slowly fades to grey.`
+- **Line (Mia, into the mobile):** "Hello?.."
+- **Sound:** in the headset, a beat later, her own voice: "Hello?.."
 
-### Часть F. Титр (56–60 с)
+### Part F. Title card (56–60 s)
 
-- Резкий уход в чёрное на её вдохе.
-- Название белой бумагой по чёрному, один удар в музыке.
-- Ниже слоган: «Ваш отзыв очень важен для нас.»
+- Hard cut to black on her inhale.
+- The title in white paper letters on black, a single hit in the music.
+- Below it, the tagline: "Your feedback is very important to us."
 
-## Открытые вопросы
+## Open questions
 
-- Название: «Exit Interview» — рабочий вариант.
-- Язык реплик: сейчас русский; для международного конкурса, возможно, нужен английский или субтитры.
-- Стилевые референсы не получены — блок «Визуальный язык» написан по описанию, без них.
+- Title: "Exit Interview" is a working option.
+- Heroine's name: "Mia" is a working option.
+- Higgsfield model: defines the maximum clip length and how dialogue and lip-sync are produced.
 
-## Результаты
+## Results
 
-Пока нет.
+None yet.

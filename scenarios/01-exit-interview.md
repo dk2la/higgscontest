@@ -64,6 +64,29 @@ paper backdrop, miniature physical set, macro photography, shallow depth of fiel
 subtle stop-motion feel
 ```
 
+## Generation constraints
+
+The model generates clips of at least 4 seconds. Every shot is therefore generated at 4 seconds or longer and trimmed to its edit length in the editor. Timecodes in the shot list are edit lengths, not generation lengths.
+
+- For shots that run 2–3 seconds in the edit, the action must read in any 2-second window of the clip: one simple continuous motion, no setup and no ending.
+- Pick the best window when trimming; the first and last frames of a generated clip are usually the weakest.
+- A6 is two separate generations: the headlights and the phone on the asphalt.
+- The title card is made in the editor, not generated.
+
+| Shots | Clips | Edit length each | Generate each | Generated total |
+|-------|-------|------------------|---------------|-----------------|
+| A1, A3, A4 | 3 | 4 s | 4 s | 12 s |
+| A2, A5 | 2 | 3 s | 4 s | 8 s |
+| A6 (two clips) | 2 | 1 s | 4 s | 8 s |
+| B1–B4 | 4 | 2 s | 4 s | 16 s |
+| B5 | 1 | 3 s | 4 s | 4 s |
+| C1, C3 | 2 | 3 s | 4 s | 8 s |
+| C2 | 1 | 4 s | 4 s | 4 s |
+| D1 | 1 | 3 s | 4 s | 4 s |
+| D2, D3 | 2 | 2 s | 4 s | 8 s |
+| E1–E4 | 4 | 2 s | 4 s | 16 s |
+| **Total** | **22** | **56 s** | | **88 s** |
+
 ## Shots
 
 ### Part A. Cold open (0–20 s)

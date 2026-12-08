@@ -1,10 +1,10 @@
-# Ассеты
+# Assets
 
-Исходные материалы, которые подаются в Higgsfield AI как референсы.
+Source material fed to Higgsfield AI as references.
 
-- `characters/` — персонажи
-- `locations/` — локации и фоны
-- `props/` — предметы и реквизит
-- `references/` — стилевые референсы, мудборды
+- `characters/` — character sheets
+- `locations/` — locations and backgrounds
+- `props/` — objects and props
+- `references/` — style references, moodboards
 
-Имена файлов: латиница, нижний регистр, дефисы. Сценарии ссылаются на ассеты по относительному пути от корня репозитория.
+File names: lowercase Latin letters, digits and hyphens. Scenarios refer to assets by their path from the repository root.

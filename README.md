@@ -10,6 +10,7 @@ assets/              source material for generation
   locations/         locations and backgrounds
   props/             objects and props
   references/        style references, moodboards
+previz/              box blockouts rendered in Blender
 scenarios/           generation scenarios
   _template.md       scenario template
 ```
